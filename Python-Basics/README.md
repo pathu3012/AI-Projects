@@ -1,15 +1,32 @@
 
-# Python Basics
+# Python Basics 🐍
 
-Welcome to my Python learning journey!
+My Python programming journey and beginner projects.
 
-## Topics
-- Variables
-- Data Types
+## Projects
+
+### 1. Hello GitHub
+A simple introduction program.
+
+### 2. Calculator
+Performs addition, subtraction, multiplication and division.
+
+### 3. Number Guessing Game
+A game using random numbers and loops.
+
+### 4. Personal Expense Tracker
+Tracks expenses and calculates spending.
+
+### 5. Library Management System
+Manages books, borrowing and returning.
+
+## Concepts Learned
+- Variables and Data Types
 - Conditional Statements
 - Loops
 - Functions
-- Basic Programs
+- Lists and Dictionaries
+- Random Module
 
 ## Goal
-Learning Python programming for Artificial Intelligence.
+Improving my Python skills and learning Artificial Intelligence.
